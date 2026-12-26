@@ -1,0 +1,542 @@
+{
+  "4": {
+    "title": "More Control Flow Tools",
+    "parent": null,
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#more-control-flow-tools"
+  },
+  "4.1": {
+    "title": "if Statements",
+    "parent": "4",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#if-statements"
+  },
+  "4.2": {
+    "title": "for Statements",
+    "parent": "4",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#for-statements"
+  },
+  "4.3": {
+    "title": "The range() Function",
+    "parent": "4",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#the-range-function"
+  },
+  "4.4": {
+    "title": "break and continue Statements",
+    "parent": "4",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#break-and-continue-statements"
+  },
+  "4.5": {
+    "title": "else Clauses on Loops",
+    "parent": "4",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#else-clauses-on-loops"
+  },
+  "4.6": {
+    "title": "pass Statements",
+    "parent": "4",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#pass-statements"
+  },
+  "4.7": {
+    "title": "match Statements",
+    "parent": "4",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#match-statements"
+  },
+  "4.8": {
+    "title": "Defining Functions",
+    "parent": "4",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#defining-functions"
+  },
+  "4.9": {
+    "title": "More on Defining Functions",
+    "parent": "4",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#more-on-defining-functions"
+  },
+  "4.9.1": {
+    "title": "Default Argument Values",
+    "parent": "4.9",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#default-argument-values"
+  },
+  "4.9.2": {
+    "title": "Keyword Arguments",
+    "parent": "4.9",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#keyword-arguments"
+  },
+  "4.9.3": {
+    "title": "Special parameters",
+    "parent": "4.9",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#special-parameters"
+  },
+  "4.9.3.1": {
+    "title": "Positional-or-Keyword Arguments",
+    "parent": "4.9.3",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#positional-or-keyword-arguments"
+  },
+  "4.9.3.2": {
+    "title": "Positional-Only Parameters",
+    "parent": "4.9.3",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#positional-only-parameters"
+  },
+  "4.9.3.3": {
+    "title": "Keyword-Only Arguments",
+    "parent": "4.9.3",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#keyword-only-arguments"
+  },
+  "4.9.3.4": {
+    "title": "Function Examples",
+    "parent": "4.9.3",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#function-examples"
+  },
+  "4.9.3.5": {
+    "title": "Recap",
+    "parent": "4.9.3",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#recap"
+  },
+  "4.9.4": {
+    "title": "Arbitrary Argument Lists",
+    "parent": "4.9",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#arbitrary-argument-lists"
+  },
+  "4.9.5": {
+    "title": "Unpacking Argument Lists",
+    "parent": "4.9",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#unpacking-argument-lists"
+  },
+  "4.9.6": {
+    "title": "Lambda Expressions",
+    "parent": "4.9",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#lambda-expressions"
+  },
+  "4.9.7": {
+    "title": "Documentation Strings",
+    "parent": "4.9",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#documentation-strings"
+  },
+  "4.9.8": {
+    "title": "Function Annotations",
+    "parent": "4.9",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#function-annotations"
+  },
+  "4.10": {
+    "title": "Intermezzo: Coding Style",
+    "parent": "4",
+    "url": "https://docs.python.org/3.12/tutorial/controlflow.html#intermezzo-coding-style"
+  },
+  "5": {
+    "title": "Data Structures",
+    "parent": null,
+    "url": "https://docs.python.org/3.12/tutorial/datastructures.html#data-structures"
+  },
+  "5.1": {
+    "title": "More on Lists",
+    "parent": "5",
+    "url": "https://docs.python.org/3.12/tutorial/datastructures.html#more-on-lists"
+  },
+  "5.1.1": {
+    "title": "Using Lists as Stacks",
+    "parent": "5.1",
+    "url": "https://docs.python.org/3.12/tutorial/datastructures.html#using-lists-as-stacks"
+  },
+  "5.1.2": {
+    "title": "Using Lists as Queues",
+    "parent": "5.1",
+    "url": "https://docs.python.org/3.12/tutorial/datastructures.html#using-lists-as-queues"
+  },
+  "5.1.3": {
+    "title": "List Comprehensions",
+    "parent": "5.1",
+    "url": "https://docs.python.org/3.12/tutorial/datastructures.html#list-comprehensions"
+  },
+  "5.1.4": {
+    "title": "Nested List Comprehensions",
+    "parent": "5.1",
+    "url": "https://docs.python.org/3.12/tutorial/datastructures.html#nested-list-comprehensions"
+  },
+  "5.2": {
+    "title": "The del statement",
+    "parent": "5",
+    "url": "https://docs.python.org/3.12/tutorial/datastructures.html#the-del-statement"
+  },
+  "5.3": {
+    "title": "Tuples and Sequences",
+    "parent": "5",
+    "url": "https://docs.python.org/3.12/tutorial/datastructures.html#tuples-and-sequences"
+  },
+  "5.4": {
+    "title": "Sets",
+    "parent": "5",
+    "url": "https://docs.python.org/3.12/tutorial/datastructures.html#sets"
+  },
+  "5.5": {
+    "title": "Dictionaries",
+    "parent": "5",
+    "url": "https://docs.python.org/3.12/tutorial/datastructures.html#dictionaries"
+  },
+  "5.6": {
+    "title": "Looping Techniques",
+    "parent": "5",
+    "url": "https://docs.python.org/3.12/tutorial/datastructures.html#looping-techniques"
+  },
+  "5.7": {
+    "title": "More on Conditions",
+    "parent": "5",
+    "url": "https://docs.python.org/3.12/tutorial/datastructures.html#more-on-conditions"
+  },
+  "5.8": {
+    "title": "Comparing Sequences and Other Types",
+    "parent": "5",
+    "url": "https://docs.python.org/3.12/tutorial/datastructures.html#comparing-sequences-and-other-types"
+  },
+  "6": {
+    "title": "Modules",
+    "parent": null,
+    "url": "https://docs.python.org/3.12/tutorial/modules.html#modules"
+  },
+  "6.1": {
+    "title": "More on Modules",
+    "parent": "6",
+    "url": "https://docs.python.org/3.12/tutorial/modules.html#more-on-modules"
+  },
+  "6.1.1": {
+    "title": "Executing modules as scripts",
+    "parent": "6.1",
+    "url": "https://docs.python.org/3.12/tutorial/modules.html#executing-modules-as-scripts"
+  },
+  "6.1.2": {
+    "title": "The Module Search Path",
+    "parent": "6.1",
+    "url": "https://docs.python.org/3.12/tutorial/modules.html#the-module-search-path"
+  },
+  "6.1.3": {
+    "title": "“Compiled” Python files",
+    "parent": "6.1",
+    "url": "https://docs.python.org/3.12/tutorial/modules.html#compiled-python-files"
+  },
+  "6.2": {
+    "title": "Standard Modules",
+    "parent": "6",
+    "url": "https://docs.python.org/3.12/tutorial/modules.html#standard-modules"
+  },
+  "6.3": {
+    "title": "The dir() Function",
+    "parent": "6",
+    "url": "https://docs.python.org/3.12/tutorial/modules.html#the-dir-function"
+  },
+  "6.4": {
+    "title": "Packages",
+    "parent": "6",
+    "url": "https://docs.python.org/3.12/tutorial/modules.html#packages"
+  },
+  "6.4.1": {
+    "title": "Importing * From a Package",
+    "parent": "6.4",
+    "url": "https://docs.python.org/3.12/tutorial/modules.html#importing-from-a-package"
+  },
+  "6.4.2": {
+    "title": "Intra-package References",
+    "parent": "6.4",
+    "url": "https://docs.python.org/3.12/tutorial/modules.html#intra-package-references"
+  },
+  "6.4.3": {
+    "title": "Packages in Multiple Directories",
+    "parent": "6.4",
+    "url": "https://docs.python.org/3.12/tutorial/modules.html#packages-in-multiple-directories"
+  },
+  "7": {
+    "title": "Input and Output",
+    "parent": null,
+    "url": "https://docs.python.org/3.12/tutorial/inputoutput.html#input-and-output"
+  },
+  "7.1": {
+    "title": "Fancier Output Formatting",
+    "parent": "7",
+    "url": "https://docs.python.org/3.12/tutorial/inputoutput.html#fancier-output-formatting"
+  },
+  "7.1.1": {
+    "title": "Formatted String Literals",
+    "parent": "7.1",
+    "url": "https://docs.python.org/3.12/tutorial/inputoutput.html#formatted-string-literals"
+  },
+  "7.1.2": {
+    "title": "The String format() Method",
+    "parent": "7.1",
+    "url": "https://docs.python.org/3.12/tutorial/inputoutput.html#the-string-format-method"
+  },
+  "7.1.3": {
+    "title": "Manual String Formatting",
+    "parent": "7.1",
+    "url": "https://docs.python.org/3.12/tutorial/inputoutput.html#manual-string-formatting"
+  },
+  "7.1.4": {
+    "title": "Old string formatting",
+    "parent": "7.1",
+    "url": "https://docs.python.org/3.12/tutorial/inputoutput.html#old-string-formatting"
+  },
+  "7.2": {
+    "title": "Reading and Writing Files",
+    "parent": "7",
+    "url": "https://docs.python.org/3.12/tutorial/inputoutput.html#reading-and-writing-files"
+  },
+  "7.2.1": {
+    "title": "Methods of File Objects",
+    "parent": "7.2",
+    "url": "https://docs.python.org/3.12/tutorial/inputoutput.html#methods-of-file-objects"
+  },
+  "7.2.2": {
+    "title": "Saving structured data with json",
+    "parent": "7.2",
+    "url": "https://docs.python.org/3.12/tutorial/inputoutput.html#saving-structured-data-with-json"
+  },
+  "8": {
+    "title": "Errors and Exceptions",
+    "parent": null,
+    "url": "https://docs.python.org/3.12/tutorial/errors.html#errors-and-exceptions"
+  },
+  "8.1": {
+    "title": "Syntax Errors",
+    "parent": "8",
+    "url": "https://docs.python.org/3.12/tutorial/errors.html#syntax-errors"
+  },
+  "8.2": {
+    "title": "Exceptions",
+    "parent": "8",
+    "url": "https://docs.python.org/3.12/tutorial/errors.html#exceptions"
+  },
+  "8.3": {
+    "title": "Handling Exceptions",
+    "parent": "8",
+    "url": "https://docs.python.org/3.12/tutorial/errors.html#handling-exceptions"
+  },
+  "8.4": {
+    "title": "Raising Exceptions",
+    "parent": "8",
+    "url": "https://docs.python.org/3.12/tutorial/errors.html#raising-exceptions"
+  },
+  "8.5": {
+    "title": "Exception Chaining",
+    "parent": "8",
+    "url": "https://docs.python.org/3.12/tutorial/errors.html#exception-chaining"
+  },
+  "8.6": {
+    "title": "User-defined Exceptions",
+    "parent": "8",
+    "url": "https://docs.python.org/3.12/tutorial/errors.html#user-defined-exceptions"
+  },
+  "8.7": {
+    "title": "Defining Clean-up Actions",
+    "parent": "8",
+    "url": "https://docs.python.org/3.12/tutorial/errors.html#defining-clean-up-actions"
+  },
+  "8.8": {
+    "title": "Predefined Clean-up Actions",
+    "parent": "8",
+    "url": "https://docs.python.org/3.12/tutorial/errors.html#predefined-clean-up-actions"
+  },
+  "8.9": {
+    "title": "Raising and Handling Multiple Unrelated Exceptions",
+    "parent": "8",
+    "url": "https://docs.python.org/3.12/tutorial/errors.html#raising-and-handling-multiple-unrelated-exceptions"
+  },
+  "8.10": {
+    "title": "Enriching Exceptions with Notes",
+    "parent": "8",
+    "url": "https://docs.python.org/3.12/tutorial/errors.html#enriching-exceptions-with-notes"
+  },
+  "9": {
+    "title": "Classes",
+    "parent": null,
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#classes"
+  },
+  "9.1": {
+    "title": "A Word About Names and Objects",
+    "parent": "9",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#a-word-about-names-and-objects"
+  },
+  "9.2": {
+    "title": "Python Scopes and Namespaces",
+    "parent": "9",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#python-scopes-and-namespaces"
+  },
+  "9.2.1": {
+    "title": "Scopes and Namespaces Example",
+    "parent": "9.2",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#scopes-and-namespaces-example"
+  },
+  "9.3": {
+    "title": "A First Look at Classes",
+    "parent": "9",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#a-first-look-at-classes"
+  },
+  "9.3.1": {
+    "title": "Class Definition Syntax",
+    "parent": "9.3",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#class-definition-syntax"
+  },
+  "9.3.2": {
+    "title": "Class Objects",
+    "parent": "9.3",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#class-objects"
+  },
+  "9.3.3": {
+    "title": "Instance Objects",
+    "parent": "9.3",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#instance-objects"
+  },
+  "9.3.4": {
+    "title": "Method Objects",
+    "parent": "9.3",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#method-objects"
+  },
+  "9.3.5": {
+    "title": "Class and Instance Variables",
+    "parent": "9.3",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#class-and-instance-variables"
+  },
+  "9.4": {
+    "title": "Random Remarks",
+    "parent": "9",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#random-remarks"
+  },
+  "9.5": {
+    "title": "Inheritance",
+    "parent": "9",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#inheritance"
+  },
+  "9.5.1": {
+    "title": "Multiple Inheritance",
+    "parent": "9.5",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#multiple-inheritance"
+  },
+  "9.6": {
+    "title": "Private Variables",
+    "parent": "9",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#private-variables"
+  },
+  "9.7": {
+    "title": "Odds and Ends",
+    "parent": "9",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#odds-and-ends"
+  },
+  "9.8": {
+    "title": "Iterators",
+    "parent": "9",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#iterators"
+  },
+  "9.9": {
+    "title": "Generators",
+    "parent": "9",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#generators"
+  },
+  "9.10": {
+    "title": "Generator Expressions",
+    "parent": "9",
+    "url": "https://docs.python.org/3.12/tutorial/classes.html#generator-expressions"
+  },
+  "10": {
+    "title": "Brief Tour of the Standard Library",
+    "parent": null,
+    "url": "https://docs.python.org/3.12/tutorial/stdlib.html#brief-tour-of-the-standard-library"
+  },
+  "10.1": {
+    "title": "Operating System Interface",
+    "parent": "10",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib.html#operating-system-interface"
+  },
+  "10.2": {
+    "title": "File Wildcards",
+    "parent": "10",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib.html#file-wildcards"
+  },
+  "10.3": {
+    "title": "Command Line Arguments",
+    "parent": "10",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib.html#command-line-arguments"
+  },
+  "10.4": {
+    "title": "Error Output Redirection and Program Termination",
+    "parent": "10",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib.html#error-output-redirection-and-program-termination"
+  },
+  "10.5": {
+    "title": "String Pattern Matching",
+    "parent": "10",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib.html#string-pattern-matching"
+  },
+  "10.6": {
+    "title": "Mathematics",
+    "parent": "10",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib.html#mathematics"
+  },
+  "10.7": {
+    "title": "Internet Access",
+    "parent": "10",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib.html#internet-access"
+  },
+  "10.8": {
+    "title": "Dates and Times",
+    "parent": "10",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib.html#dates-and-times"
+  },
+  "10.9": {
+    "title": "Data Compression",
+    "parent": "10",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib.html#data-compression"
+  },
+  "10.10": {
+    "title": "Performance Measurement",
+    "parent": "10",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib.html#performance-measurement"
+  },
+  "10.11": {
+    "title": "Quality Control",
+    "parent": "10",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib.html#quality-control"
+  },
+  "10.12": {
+    "title": "Batteries Included",
+    "parent": "10",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib.html#batteries-included"
+  },
+  "11": {
+    "title": "Brief Tour of the Standard Library — Part II",
+    "parent": null,
+    "url": "https://docs.python.org/3.12/tutorial/stdlib2.html#brief-tour-of-the-standard-library-part-ii"
+  },
+  "11.1": {
+    "title": "Output Formatting",
+    "parent": "11",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib2.html#output-formatting"
+  },
+  "11.2": {
+    "title": "Templating",
+    "parent": "11",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib2.html#templating"
+  },
+  "11.3": {
+    "title": "Working with Binary Data Record Layouts",
+    "parent": "11",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib2.html#working-with-binary-data-record-layouts"
+  },
+  "11.4": {
+    "title": "Multi-threading",
+    "parent": "11",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib2.html#multi-threading"
+  },
+  "11.5": {
+    "title": "Logging",
+    "parent": "11",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib2.html#logging"
+  },
+  "11.6": {
+    "title": "Weak References",
+    "parent": "11",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib2.html#weak-references"
+  },
+  "11.7": {
+    "title": "Tools for Working with Lists",
+    "parent": "11",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib2.html#tools-for-working-with-lists"
+  },
+  "11.8": {
+    "title": "Decimal Floating-Point Arithmetic",
+    "parent": "11",
+    "url": "https://docs.python.org/3.12/tutorial/stdlib2.html#decimal-floating-point-arithmetic"
+  }
+}

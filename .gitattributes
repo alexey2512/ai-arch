@@ -1,0 +1,3 @@
+* text=auto eol=lf
+HW1/data/source/*.html -text
+HW1/data/questions.tsv -text

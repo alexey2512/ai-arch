@@ -1,0 +1,31 @@
+id	type	query	gold
+L01	local	Why does a list passed as a default argument accumulate entries between calls?	4.9.1
+L02	local	Which data structure lets me efficiently remove the oldest item from the left of a FIFO queue?	5.1.2
+L03	local	How do I specify the names that a wildcard import should expose from my package?	6.4.1
+L04	local	How can I run a module's command line interface only when it is executed as a script?	6.1.1
+L05	local	How can I store a nested Python dictionary in a portable text file and restore it?	7.2.2
+L06	local	How do I raise an application error while preserving the original exception as its explicit cause?	8.5
+L07	local	How can I attach extra diagnostic messages to an exception after creating it?	8.10
+L08	local	Why do attributes with two leading underscores get renamed inside a class?	9.6
+L09	local	How do I benchmark two tiny pieces of Python code without writing my own timer?	10.10
+L10	local	How do I keep a cache of objects without preventing the garbage collector from reclaiming them?	11.6
+H01	hierarchical	What are the different ways to constrain whether callers pass parameters by position or by name?	4.9.3|4.9.3.1|4.9.3.2|4.9.3.3
+H02	hierarchical	Which function definition features let callers omit arguments, pass named values or supply an arbitrary number of inputs?	4.9|4.9.1|4.9.2|4.9.4
+H03	hierarchical	How can the same list operations support both last-in first-out and first-in first-out processing?	5.1|5.1.1|5.1.2
+H04	hierarchical	How does the import system locate a module and reuse a cached compiled version?	6.1|6.1.2|6.1.3
+H05	hierarchical	How do packages organize modules, control wildcard exports and allow imports between siblings?	6.4|6.4.1|6.4.2
+H06	hierarchical	How can I align and interpolate values for printed output using f-strings, format calls or manual padding?	7.1|7.1.1|7.1.2|7.1.3
+H07	hierarchical	How do I open files safely, perform reads and writes, and serialize structured objects to them?	7.2|7.2.1|7.2.2
+H08	hierarchical	How do Python name binding rules work and which example shows the effects of global and nonlocal assignments?	9.2|9.2.1
+H09	hierarchical	How do class definitions produce class objects, instances and bound methods?	9.3|9.3.1|9.3.2|9.3.3|9.3.4
+H10	hierarchical	How does method lookup in derived classes extend to classes with several bases?	9.5|9.5.1
+X01	cross-reference	The discussion of if statements suggests an alternative for comparing one value with several constants. Where is that alternative explained?	4.7
+X02	cross-reference	Instead of iterating over range(len(items)), which linked section demonstrates getting an index and value together?	5.6
+X03	cross-reference	The loop else explanation compares it to the else in a try statement. Where can I see the exception handling version?	8.3
+X04	cross-reference	The introduction to defining functions mentions a string as the first statement. Where are the conventions for writing that string?	4.9.7
+X05	cross-reference	The section about arbitrary argument lists says extra inputs are packed together. Where is the resulting immutable sequence type described?	5.3
+X06	cross-reference	In the matrix transpose example using zip(*matrix), where is the star at the call site explained?	4.9.5
+X07	cross-reference	The sets section compares its comprehension syntax to an earlier construct. Where is the original technique for lists introduced?	5.1.3
+X08	cross-reference	Importing fibo only adds the module name to the current namespace. Which linked section explains how Python resolves names?	9.2
+X09	cross-reference	The module search path discussion mentions changing sys.path after initialization. Which linked section shows how to append a directory?	6.2
+X10	cross-reference	The example of dogs sharing one list of tricks refers back to an explanation of aliasing. Where is that concept introduced?	9.1
